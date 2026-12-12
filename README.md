@@ -123,3 +123,25 @@ This project combines patterns from:
 ## 📄 License
 
 MIT
+
+## [[Repository Service Registry]]
+
+This repository is a proposed provider in the Worldwidebro ecosystem. Confirm the service against the implementation and accountable owner before operational routing.
+
+| Attribute | Proposed assignment |
+| --- | --- |
+| Service domain | Sales |
+| Primary consumer | [[WorldwidebroVex]] ([repository](https://github.com/Worldwidebro/WorldwidebroVex)) |
+| Responsibility | Investor and client presentation assets |
+| Candidate reference | repo-service-277 |
+| Verification | Proposed; verify against README/code |
+
+### [[Service Contract]]
+
+- **Inputs:** Authorized leads, customer requests, campaign or service context.
+- **Outputs:** Qualified handoffs, customer outcomes and performance records.
+- **Ownership:** Resolve the repository and consumer IDs with [[IDCrosslink]], and confirm venture ownership in [[VentureRegistry]].
+- **Handoff:** Register the provider-to-consumer relationship in [[connections]] with an interface, authorization and evidence; publish verified topology through [[maps]].
+- **Evidence:** Record source, revision, operating status and validated results in [[companybrain]]. Use [[SSOT]] for canonical authority and [[IzaOs]] for approved execution.
+
+[Repository service candidates](https://github.com/Worldwidebro/SSOT/blob/main/registries/repository-service-candidates.json) · [Identity](https://github.com/Worldwidebro/IDCrosslink) · [Connections](https://github.com/Worldwidebro/connections) · [Maps](https://github.com/Worldwidebro/maps) · [CompanyBrain](https://github.com/Worldwidebro/companybrain)
